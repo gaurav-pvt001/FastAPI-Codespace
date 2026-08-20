@@ -16,11 +16,10 @@ def health_check():
     }
 
 
-@app.get("/models")
-def get_models():
+@app.get("/about")
+def about():
     return {
-        "models": [
-            "gemini",
-            "mistral"
-        ]
+        "name": "Gaurav",
+        "role": "AI Engineer",
+        "version": "1.0"
     }
