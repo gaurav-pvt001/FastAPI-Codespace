@@ -14,3 +14,13 @@ def health_check():
     return{
         "message":"success -- everything is working fine you can proceed to your DEVELOPMENT"
     }
+
+
+@app.get("/models")
+def get_models():
+    return {
+        "models": [
+            "gemini",
+            "mistral"
+        ]
+    }
